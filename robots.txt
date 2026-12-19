@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /suian-2026/
